@@ -1,6 +1,6 @@
 **Situation** - The challenge provides a pcap file which contains communication between 2 ip addresses through ICMP communication.
 
-**Goal **- Discover the flag by figuring out how the flag was exfiltrated through these pings.
+**Goal**- Discover the flag by figuring out how the flag was exfiltrated through these pings.
 
 **Solution** - The exfiltration is being conducted through time shift.  This means that time between each ping can be represented as a binary digit, and capturing the time delta between all the pings will translate into binary data exfiltration.  
 
