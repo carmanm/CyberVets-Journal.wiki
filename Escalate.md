@@ -1,1 +1,0 @@
-All Escalate challenge notes here.
