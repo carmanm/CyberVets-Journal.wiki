@@ -1,29 +1,48 @@
-**Situation** - Traverse a SSH log file for failed passwords, public keys, and successful attempts.
+**Situation** - A large PCAP file is provided with many ip addresses and services running. 
 
-**Solution** - The following is the bash script I wrote to find the number of each specified log entry.
+**Goal** - Find all the services, mac addresses, and ip addresses running over the interface.  Specify 10 hosts with their ip, mac, and port.  
 
-#!/bin/bash
+**Solution** - Download to a CSV file.  Run the following python script for identifying IP addresses with multiple connections over the interface.  Name the CSV file: 'pcapMAC'
 
-read -p "Enter Log File Name:" LogFileName
+pcapDissector.py
+__________
 
-read -p "Enter IP Address:" IPAddress;
+import csv
+
+pcapMAC = open("pcapMAC", "r")
+pcapMACwrite = open("pacpMACsumm", "w")
+
+IpPortList = []
 
 
-#6e853fd6c9a3d0216aea061d1dc83290
+with open('pcapMAC') as file:
+        reader = csv.reader(file, delimiter=',')
+        lineCount = 0
+        
+        for row in file:
+                rowItems = row.split(",")
+                SrcIP = rowItems[2]
+                SrcMac = rowItems[3]
+                
+                DestIP = rowItems[4]
+                DestMac = rowItems[5]
+                
+                SrcPort = rowItems[7]
+                DestPort = rowItems[8]
+                
+                IpPortList.append((SrcIP,SrcMac,SrcPort))
+              
+IpPortList_set = set(IpPortList)
+
+Unique_IpPortList = (list(IpPortList_set))
+
+Unique_IpPortList.sort()
 
 
-echo "FAILED ATTEMPTS:"
 
-grep -e "$IPAddress" $LogFileName | grep -c "Failed password"
+for item in Unique_IpPortList:
+        print(item[0] + '   ' + item[1] + '   ' + item[2])
+       
+        
+                
 
-echo "SUCCESS: "
-
-grep -e "$IPAddress" $LogFileName | grep -c "Accepted password"
-
-echo "ACCEPTED PUBLIC KEY:"
-
-grep -e "$IPAddress" $LogFileName | grep -c "Accepted publickey"
-
-echo "Total Logs: "
-
-grep -c -e "$IPAddress" $LogFileName 
