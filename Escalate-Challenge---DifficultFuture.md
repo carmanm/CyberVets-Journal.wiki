@@ -38,8 +38,6 @@ Unique_IpPortList = (list(IpPortList_set))
 
 Unique_IpPortList.sort()
 
-
-
 for item in Unique_IpPortList:
         print(item[0] + '   ' + item[1] + '   ' + item[2])
        
