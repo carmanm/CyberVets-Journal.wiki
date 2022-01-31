@@ -30,8 +30,7 @@ with open('pcapMAC') as file:
                 SrcPort = rowItems[7]
                 DestPort = rowItems[8]
                 
-                IpPortList.append((SrcIP,SrcMac,SrcPort))
-              
+                IpPortList.append((SrcIP,SrcMac,SrcPort)) 
 IpPortList_set = set(IpPortList)
 
 Unique_IpPortList = (list(IpPortList_set))
