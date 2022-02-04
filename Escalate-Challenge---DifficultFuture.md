@@ -10,6 +10,7 @@ __________
 import csv
 
 pcapMAC = open("pcapMAC", "r")
+
 pcapMACwrite = open("pacpMACsumm", "w")
 
 IpPortList = []
