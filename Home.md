@@ -8,4 +8,4 @@ _Use the following table of contents for wiki search criteria:_
 
 **(1) "Escalate" - OFFENSIVE SECURITY CHALLENGES** - Valuable lessons learned in penetration testing through difficult hack-the-box style challenges
 
-**(2) "*" - __**
+**(2) "SOP" - STANDARD OPERATING PROCEDURES** - Personal methodology for various security routines
