@@ -4,6 +4,8 @@
 
 **Solution** - Download to a CSV file.  Run the following python script for identifying IP addresses with multiple connections over the interface.  Name the CSV file: 'pcapMAC'
 
+Addresses with multiple entries in the resulting list are the target addresses.
+
 pcapDissector.py
 __________
 
