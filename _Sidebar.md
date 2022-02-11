@@ -1,1 +1,3 @@
 # About
+
+I'm currently a linguist in USMC signals intelligence community with a background in software development.  Before my service I worked on a development team with a small company building the database and reporting aspect of their software.  Though my military service came with different responsibilities, I never stopped making my own code projects to solve problems and reduce inefficiencies.  Today, I'm using my coding skills and intelligence experience to work toward stronger cyber-defense through ethical hacking.  
