@@ -7,43 +7,46 @@
 pcapDissector.py
 __________
 
-`import csv`
+```python
 
-`pcapMAC = open("pcapMAC", "r")`
-`pcapMACwrite = open("pacpMACsumm", "w")`
+import csv
 
-`IpPortList = []`
+pcapMAC = open("pcapMAC", "r")
+pcapMACwrite = open("pacpMACsumm", "w")
+
+IpPortList = []
 
 
-`with open('pcapMAC') as file:`
-        `reader = csv.reader(file, delimiter=',')`
-        `lineCount = 0`
+with open('pcapMAC') as file:
+        reader = csv.reader(file, delimiter=',')
+        lineCount = 0
         
-        `for row in file:`
-                `rowItems = row.split(",")`
-                `SrcIP = rowItems[2]`
-                `SrcMac = rowItems[3]`
+        for row in file:
+                rowItems = row.split(",")
+                SrcIP = rowItems[2]
+                SrcMac = rowItems[3]
                 
-                `DestIP = rowItems[4]`
-                `DestMac = rowItems[5]`
+                DestIP = rowItems[4]
+                DestMac = rowItems[5]
                 
-                `SrcPort = rowItems[7]`
-                `DestPort = rowItems[8]`
+                SrcPort = rowItems[7]
+                DestPort = rowItems[8]
                 
-                `IpPortList.append((SrcIP,SrcMac,SrcPort))`
+                IpPortList.append((SrcIP,SrcMac,SrcPort))
               
-`IpPortList_set = set(IpPortList)`
+IpPortList_set = set(IpPortList)
 
-`Unique_IpPortList = (list(IpPortList_set))`
+Unique_IpPortList = (list(IpPortList_set))
 
-`Unique_IpPortList.sort()`
+Unique_IpPortList.sort()
 
 
 
-`for item in Unique_IpPortList:`
-        `print(item[0] + '   ' + item[1] + '   ' + item[2])`
+for item in Unique_IpPortList:
+        print(item[0] + '   ' + item[1] + '   ' + item[2])
        
 
+```
         
                 
 
