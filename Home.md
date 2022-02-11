@@ -4,6 +4,8 @@ This wiki is made to document and journal accomplishments and noteworthy learnin
 
 The pages currently showcase offensive security challenges, but will soon contain lessons learned beyond strictly offensive.
 
+***
+
 _Use the following table of contents for wiki search criteria:_
 
 **(1) "Escalate" - OFFENSIVE SECURITY CHALLENGES** - Valuable lessons learned in penetration testing through difficult hack-the-box style challenges
