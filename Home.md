@@ -1,7 +1,8 @@
-Welcome to the CyberVets-ePortfolio of carmanm!
+### **Welcome to the CyberVets-ePortfolio of carmanm!**
 
 This wiki is made to document and journal accomplishments and noteworthy learning experiences during the CMS CyberVets internship.  Throughout my time with CMS, this wiki will act as a reference and demonstration of the skills and resources gathered in the professional learning environment that will be useful in future positions in cybersecurity.  
 
 The pages currently showcase offensive security challenges, but will soon contain lessons learned beyond strictly offensive. Use the following table of contents for wiki search criteria:
 
-**(1) "Escalate" - OFFENSIVE SECURITY CHALLENGES** - valuable lessons learned in penetration testing through difficult hack-the-box style challenges 
+**(1) "Escalate" - OFFENSIVE SECURITY CHALLENGES** - Valuable lessons learned in penetration testing through difficult hack-the-box style challenges 
+**(2) "*" - __**
