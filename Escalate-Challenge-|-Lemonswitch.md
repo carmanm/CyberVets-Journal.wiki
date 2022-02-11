@@ -3,8 +3,9 @@ Situation - Search a ssh log file for failed passwords, accepted passwords, and 
 Solution - Use grep command 
 
 1) Search for IP addresses:
+```
 grep -Eo '[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}' lemon 
-
+```
 -c is count
 
 -o is read by line
@@ -12,14 +13,15 @@ grep -Eo '[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}' lemon
 -E indicates a regular expression
 
 2) Find IP address with the most entries 
+```
 cat lemon | grep "Failed password" | grep "10.222.252.81" | wc -l
-
+```
 
 Grep for IP address:
 https://www.putorius.net/grep-an-ip-address-from-a-file.html#:~:text=In%20Linux%20you%20can%20use,as%20a%20extended%20regular%20expression.
 
-The following is a I wrote to find it:
-
+The following is a bash script I wrote to find it:
+```bash
 #!/bin/bash
 
 read -p "Enter Log File Name:" LogFileName
@@ -43,3 +45,5 @@ grep -e "$IPAddress" $LogFileName | grep -c "Accepted publickey"
 echo "Total Logs: "
 
 grep -c -e "$IPAddress" $LogFileName
+
+```
