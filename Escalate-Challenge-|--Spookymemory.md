@@ -2,9 +2,9 @@
 
 **Goal**- Discover the flag by figuring out how the flag was exfiltrated through these pings.
 
-**Solution** - The exfiltration is being conducted through time shift.  This means that time between each ping can be represented as a binary digit, and capturing the time delta between all the pings will translate into binary data exfiltration.  
+**Solution** - The exfiltration is being conducted through **time shift**.  This means that time between each ping can be represented as a binary digit, and capturing the time delta between all the pings will translate into binary data exfiltration.  
 
-In Wireshark, change the time display to "seconds since previously displayed packet".  Now we can see that each captured packet has a time difference of either .5 or .0 (high and low).  So .5 = 1 and .0 = 0.  
+In Wireshark, change the time display to "**seconds since previously displayed packet**".  Now we can see that each captured packet has a time difference of either .5 or .0 (high and low).  So .5 = 1 and .0 = 0.  
 
 We can export the csv, put it in excel, and find and replace each time difference to show the binary data being exfiltrated.  When converting this to ASCII characters, we are _delighted_ to find they are encrypted.  
 
@@ -19,7 +19,9 @@ For example:
 The following is how we find the key by knowing that the first character is "f".  
 
 10110011 - encrypted binary
+
 01100110 - ASCII "f"
+
 11010101 - KEY
 
 With the key we can take the concatenated binary and convert it with the key using the website:
