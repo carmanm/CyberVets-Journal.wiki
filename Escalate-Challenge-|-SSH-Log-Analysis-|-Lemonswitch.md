@@ -1,6 +1,8 @@
-Situation - Search a ssh log file for failed passwords, accepted passwords, and accepted public keys for individual ip addresses.
+**Lessons Learned** - Knowing the tools of the Linux command line is essential for offensive operations in a variety of circumstances.  In this circumstance, a strong understanding of grep allows for more efficient analysis of directory file systems.  
 
-Solution - Use grep command 
+**Situation** - Search a ssh log file for failed passwords, accepted passwords, and accepted public keys for individual ip addresses.
+
+**Solution** - Use grep command 
 
 1) Search for IP addresses:
 ```
