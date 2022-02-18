@@ -1,3 +1,5 @@
+**Lessons Learned** - Analysis of massive PCAP files in Wireshark can be effectively parsed with custom scripts.  While Wireshark has extensive tools for summary and discovery, repetitive targeted analysis can be conducted through custom scripts and used in the future as well.  Data analysis capability is a key part of effective network monitoring.
+
 **Situation** - A large PCAP file is provided with many ip addresses and services running. 
 
 **Goal** - Find all the services, mac addresses, and ip addresses running over the interface.  Specify 10 hosts with their ip, mac, and port.  
