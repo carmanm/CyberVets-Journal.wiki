@@ -1,3 +1,5 @@
+**Lessons Learned** - This culminating challenge demonstrates a strong fundamental toolkit for basic web exploitation.  Here we demonstrated our understanding of attack vectors within a web server.  Proxy HTTP monitoring/editing, SQL injection, command injection, XSS, and reverse shell generating and deploying are all parts of the process of exploiting this server.
+
 **Situation -** An IP address is provided from which 4 flags can be found
 
 **Goal -** Use SQL injection, php injection, cookie manipulation, and a reverse shell to get the flags
