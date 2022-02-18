@@ -1,3 +1,5 @@
+**Lessons Learned** - Data exfiltration stealth is key for attackers not getting noticed.  Having a detailed understanding of the methods of steganography, ciphers, and exfiltration routes allows for the sight for anomalies with well-hidden exfiltration attempts and general offensive stealth. 
+
 **Situation** - The challenge provides a pcap file which contains communication between 2 ip addresses through ICMP communication.
 
 **Goal**- Discover the flag by figuring out how the flag was exfiltrated through these pings.
