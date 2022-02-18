@@ -1,3 +1,5 @@
+**Lessons Learned** - Using a variety of vulnerability scanning tools and techniques was a key lesson learned in this challenge. A detailed understanding of the site map and page interaction through proxy HTTP analysis is essential for properly evaluating potential attack vectors.  
+
 **Mission**- Break into the server through the IP address and find the flag
 
 
