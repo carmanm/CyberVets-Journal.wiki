@@ -5,16 +5,17 @@
 # EXPERIENCE
 
 ## CMS CYBERVET INTERN
-### _Center for Medicare Medicaid Services, Baltimore, MD/ Jan 2022 - Present_
+**_Center for Medicare Medicaid Services, Baltimore, MD/ Jan 2022 - Present_**
 
 •	Extensively trained in SOC operations, ISSO, and penetration testing
 
 •	Experience working with seasoned professionals in government healthcare
 
 
+
 ## PASHTO CRYPTOLOGIC LANGUAGE ANALYST
 
-### _United States Marine Corps, Camp Lejeune, NC / Jul 2017 – Dec 2021_
+**_United States Marine Corps, Camp Lejeune, NC / Jul 2017 – Dec 2021_**
 
 •	Participated in intelligence missions and used Pashto operationally
 
@@ -30,9 +31,10 @@ recording, analyzing, and reporting on a wide variety of intercepted communicati
 •	Maintained 3/3/2 score Defense Language Proficiency Test (DLPT) through the duration of service
 
 
+
 ## TRAINING CHIEF (COLLATERAL DUTY)
 
-### _United States Marine Corps, Camp Lejeune, NC / Mar 2021 –Dec 2021_
+**_United States Marine Corps, Camp Lejeune, NC / Mar 2021 –Dec 2021_**
 
 •	Responsible for collaborating with company operations chief to ensure training requirements are satisfied for a company of over a hundred Marines 
 
@@ -40,9 +42,10 @@ recording, analyzing, and reporting on a wide variety of intercepted communicati
 
 
 
+
 ## SQL AND CRYSTAL REPORTS DEVELOPER 
 
-### _SBI Software, Portland, OR / Aug 2016 - Jul 2017_
+**_SBI Software, Portland, OR / Aug 2016 - Jul 2017_**
 
 •	Transitioned from customer support specialist to development team in under a month due to demonstrated coding ability despite a lack of formal professional experience.
 
