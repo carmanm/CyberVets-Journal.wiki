@@ -7,9 +7,14 @@
 ## CMS CYBERVET INTERN
 **_Center for Medicare Medicaid Services, Baltimore, MD/ Jan 2022 - Present_**
 
-•	Extensively trained in SOC operations, ISSO, and penetration testing
+•	Regularly run CTF challenges in web, network, and OS exploitation scenarios as well as reverse engineering to develop and refine skills.  (See Github “CMS Projects” for more detailed write-ups) 
 
-•	Experience working with seasoned professionals in government healthcare
+•	Present detailed reports to senior leadership as an ISSO to give informative updates and summaries of security controls in accordance with company policy and NIST SP 800-53
+
+•	Experience working with seasoned cybersecurity professionals in government healthcare with the SOC, penetration testing, and ISSO groups.
+
+•	Participated in multiple advanced security courses from MITRE and GIAC in Linux, Windows, and Defense-in-Depth concepts.
+
 
 
 
